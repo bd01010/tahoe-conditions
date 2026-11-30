@@ -1,8 +1,8 @@
 {
   "slug": "soda-springs",
   "name": "Soda Springs",
-  "fetched_at_utc": "2026-11-30T09:43:55.915750Z",
-  "stale": false,
+  "fetched_at_utc": "2026-11-30T23:17:13.990558Z",
+  "stale": true,
   "sources": {
     "ops_url": "https://www.skisodasprings.com/conditions/",
     "weather_points_url": "https://api.weather.gov/points/39.3194,-120.3789",
@@ -26,10 +26,10 @@
     "report_updated_at": null
   },
   "weather": {
-    "temp_f": 31.0,
-    "wind_mph": 24.0,
+    "temp_f": 36.0,
+    "wind_mph": 8.0,
     "wind_gust_mph": null,
-    "short_forecast": "Rain And Snow",
-    "forecast_period_name": "Overnight"
+    "short_forecast": "Chance Rain And Snow",
+    "forecast_period_name": "This Afternoon"
   }
 }

@@ -1,7 +1,7 @@
 {
   "slug": "northstar",
   "name": "Northstar California",
-  "fetched_at_utc": "2026-11-30T09:43:36.829660Z",
+  "fetched_at_utc": "2026-11-30T23:16:52.265660Z",
   "stale": false,
   "sources": {
     "ops_url": "https://www.northstarcalifornia.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
@@ -10,10 +10,10 @@
   },
   "ops": {
     "open_flag": true,
-    "lifts_open": 0,
+    "lifts_open": 8,
     "lifts_scheduled": 0,
     "lifts_total": 19,
-    "trails_open": 60,
+    "trails_open": 59,
     "trails_scheduled": 0,
     "trails_total": 108
   },
@@ -26,10 +26,10 @@
     "report_updated_at": null
   },
   "weather": {
-    "temp_f": 34.0,
-    "wind_mph": 25.0,
+    "temp_f": 41.0,
+    "wind_mph": 10.0,
     "wind_gust_mph": null,
-    "short_forecast": "Rain And Snow Likely",
-    "forecast_period_name": "Overnight"
+    "short_forecast": "Chance Rain And Snow",
+    "forecast_period_name": "This Afternoon"
   }
 }
