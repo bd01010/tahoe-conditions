@@ -1,7 +1,7 @@
 {
   "slug": "kirkwood",
   "name": "Kirkwood Mountain Resort",
-  "fetched_at_utc": "2026-12-04T17:51:51.638009Z",
+  "fetched_at_utc": "2026-12-05T00:50:01.970831Z",
   "stale": false,
   "sources": {
     "ops_url": "https://www.kirkwood.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
@@ -10,10 +10,10 @@
   },
   "ops": {
     "open_flag": true,
-    "lifts_open": 5,
-    "lifts_scheduled": 1,
+    "lifts_open": 0,
+    "lifts_scheduled": 6,
     "lifts_total": 6,
-    "trails_open": 51,
+    "trails_open": 56,
     "trails_scheduled": 0,
     "trails_total": 111
   },
@@ -29,7 +29,7 @@
     "temp_f": 27.0,
     "wind_mph": 3.0,
     "wind_gust_mph": null,
-    "short_forecast": "Patchy Fog then Widespread Frost",
-    "forecast_period_name": "Today"
+    "short_forecast": "Widespread Frost",
+    "forecast_period_name": "This Afternoon"
   }
 }
