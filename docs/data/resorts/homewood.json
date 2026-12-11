@@ -1,7 +1,7 @@
 {
   "slug": "homewood",
   "name": "Homewood Mountain Resort",
-  "fetched_at_utc": "2026-12-10T23:25:10.224548Z",
+  "fetched_at_utc": "2026-12-11T12:16:03.803303Z",
   "stale": false,
   "sources": {
     "ops_url": "https://skihomewood.com/snowreport/",
@@ -9,13 +9,13 @@
     "weather_forecast_url": "https://api.weather.gov/gridpoints/REV/29,89/forecast"
   },
   "ops": {
-    "open_flag": false,
-    "lifts_open": 0,
+    "open_flag": true,
+    "lifts_open": 2,
     "lifts_scheduled": null,
     "lifts_total": 7,
-    "trails_open": 0,
+    "trails_open": 6,
     "trails_scheduled": null,
-    "trails_total": 65
+    "trails_total": 67
   },
   "snow": {
     "new_snow_24h_in": null,
@@ -26,10 +26,10 @@
     "report_updated_at": null
   },
   "weather": {
-    "temp_f": 45.0,
-    "wind_mph": 20.0,
+    "temp_f": 31.0,
+    "wind_mph": 15.0,
     "wind_gust_mph": null,
-    "short_forecast": "Sunny",
-    "forecast_period_name": "This Afternoon"
+    "short_forecast": "Mostly Cloudy",
+    "forecast_period_name": "Overnight"
   }
 }
