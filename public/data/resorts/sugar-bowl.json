@@ -1,7 +1,7 @@
 {
   "slug": "sugar-bowl",
   "name": "Sugar Bowl",
-  "fetched_at_utc": "2026-12-21T07:50:26.739768Z",
+  "fetched_at_utc": "2026-12-21T17:47:40.187630Z",
   "stale": false,
   "sources": {
     "ops_url": "https://www.sugarbowl.com/conditions",
@@ -10,26 +10,26 @@
   },
   "ops": {
     "open_flag": true,
-    "lifts_open": 0,
+    "lifts_open": 7,
     "lifts_scheduled": null,
     "lifts_total": 11,
-    "trails_open": 74,
+    "trails_open": 76,
     "trails_scheduled": null,
     "trails_total": 105
   },
   "snow": {
-    "new_snow_24h_in": 0.0,
+    "new_snow_24h_in": 14.0,
     "new_snow_48h_in": null,
-    "base_depth_in": 35.0,
-    "season_total_in": 129.0,
+    "base_depth_in": 48.0,
+    "season_total_in": 143.0,
     "surface": null,
     "report_updated_at": null
   },
   "weather": {
-    "temp_f": 18.0,
-    "wind_mph": 24.0,
+    "temp_f": 24.0,
+    "wind_mph": 9.0,
     "wind_gust_mph": null,
-    "short_forecast": "Snow",
-    "forecast_period_name": "Tonight"
+    "short_forecast": "Widespread Freezing Fog then Light Snow",
+    "forecast_period_name": "Today"
   }
 }
