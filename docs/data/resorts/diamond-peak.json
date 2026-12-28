@@ -1,7 +1,7 @@
 {
   "slug": "diamond-peak",
   "name": "Diamond Peak",
-  "fetched_at_utc": "2026-12-27T22:06:08.244946Z",
+  "fetched_at_utc": "2026-12-28T02:19:32.652010Z",
   "stale": false,
   "sources": {
     "ops_url": "https://www.diamondpeak.com/mountain/conditions",
@@ -10,7 +10,7 @@
   },
   "ops": {
     "open_flag": true,
-    "lifts_open": 5,
+    "lifts_open": 6,
     "lifts_scheduled": null,
     "lifts_total": 7,
     "trails_open": 36,
@@ -19,17 +19,17 @@
   },
   "snow": {
     "new_snow_24h_in": 0.0,
-    "new_snow_48h_in": 14.0,
+    "new_snow_48h_in": 0.0,
     "base_depth_in": 40.0,
     "season_total_in": null,
     "surface": null,
     "report_updated_at": null
   },
   "weather": {
-    "temp_f": 37.0,
-    "wind_mph": 5.0,
+    "temp_f": 23.0,
+    "wind_mph": 10.0,
     "wind_gust_mph": null,
-    "short_forecast": "Partly Sunny",
-    "forecast_period_name": "This Afternoon"
+    "short_forecast": "Mostly Cloudy",
+    "forecast_period_name": "Tonight"
   }
 }
