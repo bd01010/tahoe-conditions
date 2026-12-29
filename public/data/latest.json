@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-29T12:18:06.518046+00:00",
+  "generated_at_utc": "2026-12-29T20:22:53.529641+00:00",
   "resorts": [
     {
       "slug": "diamond-peak",
       "name": "Diamond Peak",
-      "fetched_at_utc": "2026-12-29T12:17:19.994422Z",
+      "fetched_at_utc": "2026-12-29T20:22:08.956896Z",
       "stale": false,
       "sources": {
         "ops_url": "https://www.diamondpeak.com/mountain/conditions",
@@ -22,24 +22,24 @@
       },
       "snow": {
         "new_snow_24h_in": 0.0,
-        "new_snow_48h_in": 0.0,
+        "new_snow_48h_in": 2.0,
         "base_depth_in": 40.0,
         "season_total_in": null,
         "surface": null,
         "report_updated_at": null
       },
       "weather": {
-        "temp_f": 24.0,
+        "temp_f": 34.0,
         "wind_mph": 20.0,
         "wind_gust_mph": null,
-        "short_forecast": "Slight Chance Light Snow",
-        "forecast_period_name": "Overnight"
+        "short_forecast": "Snow Likely",
+        "forecast_period_name": "This Afternoon"
       }
     },
     {
       "slug": "mt-rose",
       "name": "Mt Rose Ski Tahoe",
-      "fetched_at_utc": "2026-12-29T12:17:22.398382Z",
+      "fetched_at_utc": "2026-12-29T20:22:11.038792Z",
       "stale": false,
       "sources": {
         "ops_url": "https://skirose.com/the-mountain/snow-report/",
@@ -56,25 +56,25 @@
         "trails_total": null
       },
       "snow": {
-        "new_snow_24h_in": 31.0,
+        "new_snow_24h_in": 1.0,
         "new_snow_48h_in": 54.0,
-        "base_depth_in": 136.5,
+        "base_depth_in": 137.5,
         "season_total_in": null,
         "surface": null,
         "report_updated_at": null
       },
       "weather": {
-        "temp_f": 23.0,
-        "wind_mph": 40.0,
+        "temp_f": 33.0,
+        "wind_mph": 55.0,
         "wind_gust_mph": null,
-        "short_forecast": "Mostly Cloudy",
-        "forecast_period_name": "Overnight"
+        "short_forecast": "Snow Likely",
+        "forecast_period_name": "This Afternoon"
       }
     },
     {
       "slug": "sierra-at-tahoe",
       "name": "Sierra-at-Tahoe",
-      "fetched_at_utc": "2026-12-29T12:17:25.710907Z",
+      "fetched_at_utc": "2026-12-29T20:22:14.846237Z",
       "stale": false,
       "sources": {
         "ops_url": "https://sierraattahoe.com/weather-snow-report/",
@@ -91,25 +91,25 @@
         "trails_total": 14
       },
       "snow": {
-        "new_snow_24h_in": 0.0,
+        "new_snow_24h_in": 9.0,
         "new_snow_48h_in": null,
         "base_depth_in": null,
-        "season_total_in": 110.0,
+        "season_total_in": 119.0,
         "surface": null,
         "report_updated_at": null
       },
       "weather": {
-        "temp_f": 25.0,
-        "wind_mph": 8.0,
+        "temp_f": 34.0,
+        "wind_mph": 13.0,
         "wind_gust_mph": null,
-        "short_forecast": "Chance Light Snow",
-        "forecast_period_name": "Overnight"
+        "short_forecast": "Snow",
+        "forecast_period_name": "This Afternoon"
       }
     },
     {
       "slug": "sugar-bowl",
       "name": "Sugar Bowl",
-      "fetched_at_utc": "2026-12-29T12:17:28.726833Z",
+      "fetched_at_utc": "2026-12-29T20:22:17.814425Z",
       "stale": false,
       "sources": {
         "ops_url": "https://www.sugarbowl.com/conditions",
@@ -118,33 +118,33 @@
       },
       "ops": {
         "open_flag": true,
-        "lifts_open": 0,
+        "lifts_open": 9,
         "lifts_scheduled": null,
         "lifts_total": 11,
-        "trails_open": 103,
+        "trails_open": 84,
         "trails_scheduled": null,
         "trails_total": 105
       },
       "snow": {
-        "new_snow_24h_in": 0.0,
+        "new_snow_24h_in": 4.0,
         "new_snow_48h_in": null,
-        "base_depth_in": 68.0,
-        "season_total_in": 176.0,
+        "base_depth_in": 69.0,
+        "season_total_in": 180.0,
         "surface": null,
         "report_updated_at": null
       },
       "weather": {
-        "temp_f": 24.0,
-        "wind_mph": 16.0,
+        "temp_f": 30.0,
+        "wind_mph": 18.0,
         "wind_gust_mph": null,
-        "short_forecast": "Light Snow Likely",
-        "forecast_period_name": "Overnight"
+        "short_forecast": "Heavy Snow",
+        "forecast_period_name": "This Afternoon"
       }
     },
     {
       "slug": "heavenly",
       "name": "Heavenly Mountain Resort",
-      "fetched_at_utc": "2026-12-29T12:17:31.689813Z",
+      "fetched_at_utc": "2026-12-29T20:22:20.784754Z",
       "stale": false,
       "sources": {
         "ops_url": "https://www.skiheavenly.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
@@ -153,8 +153,8 @@
       },
       "ops": {
         "open_flag": true,
-        "lifts_open": 0,
-        "lifts_scheduled": 24,
+        "lifts_open": 18,
+        "lifts_scheduled": 1,
         "lifts_total": 27,
         "trails_open": 95,
         "trails_scheduled": 0,
@@ -169,17 +169,17 @@
         "report_updated_at": null
       },
       "weather": {
-        "temp_f": 29.0,
-        "wind_mph": 10.0,
+        "temp_f": 38.0,
+        "wind_mph": 20.0,
         "wind_gust_mph": null,
-        "short_forecast": "Slight Chance Light Snow",
-        "forecast_period_name": "Overnight"
+        "short_forecast": "Light Snow Likely",
+        "forecast_period_name": "This Afternoon"
       }
     },
     {
       "slug": "northstar",
       "name": "Northstar California",
-      "fetched_at_utc": "2026-12-29T12:17:34.725985Z",
+      "fetched_at_utc": "2026-12-29T20:22:23.808188Z",
       "stale": false,
       "sources": {
         "ops_url": "https://www.northstarcalifornia.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
@@ -188,8 +188,8 @@
       },
       "ops": {
         "open_flag": true,
-        "lifts_open": 0,
-        "lifts_scheduled": 1,
+        "lifts_open": 11,
+        "lifts_scheduled": 0,
         "lifts_total": 19,
         "trails_open": 91,
         "trails_scheduled": 0,
@@ -204,17 +204,17 @@
         "report_updated_at": null
       },
       "weather": {
-        "temp_f": 26.0,
+        "temp_f": 35.0,
         "wind_mph": 15.0,
         "wind_gust_mph": null,
-        "short_forecast": "Chance Light Snow",
-        "forecast_period_name": "Overnight"
+        "short_forecast": "Snow",
+        "forecast_period_name": "This Afternoon"
       }
     },
     {
       "slug": "kirkwood",
       "name": "Kirkwood Mountain Resort",
-      "fetched_at_utc": "2026-12-29T12:17:37.709514Z",
+      "fetched_at_utc": "2026-12-29T20:22:26.856541Z",
       "stale": false,
       "sources": {
         "ops_url": "https://www.kirkwood.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
@@ -223,10 +223,10 @@
       },
       "ops": {
         "open_flag": true,
-        "lifts_open": 0,
-        "lifts_scheduled": 12,
+        "lifts_open": 9,
+        "lifts_scheduled": 0,
         "lifts_total": 12,
-        "trails_open": 109,
+        "trails_open": 75,
         "trails_scheduled": 0,
         "trails_total": 110
       },
@@ -239,17 +239,17 @@
         "report_updated_at": null
       },
       "weather": {
-        "temp_f": 23.0,
-        "wind_mph": 15.0,
+        "temp_f": 31.0,
+        "wind_mph": 18.0,
         "wind_gust_mph": null,
-        "short_forecast": "Chance Light Snow",
-        "forecast_period_name": "Overnight"
+        "short_forecast": "Heavy Snow",
+        "forecast_period_name": "This Afternoon"
       }
     },
     {
       "slug": "palisades-tahoe",
       "name": "Palisades Tahoe",
-      "fetched_at_utc": "2026-12-29T12:17:40.699298Z",
+      "fetched_at_utc": "2026-12-29T20:22:29.843860Z",
       "stale": false,
       "sources": {
         "ops_url": "https://www.palisadestahoe.com/mountain-information/mountain-report",
@@ -258,33 +258,33 @@
       },
       "ops": {
         "open_flag": true,
-        "lifts_open": 13,
+        "lifts_open": 12,
         "lifts_scheduled": null,
         "lifts_total": 39,
-        "trails_open": 152,
+        "trails_open": 67,
         "trails_scheduled": null,
         "trails_total": 296
       },
       "snow": {
-        "new_snow_24h_in": 0.0,
+        "new_snow_24h_in": 2.0,
         "new_snow_48h_in": null,
-        "base_depth_in": 127.0,
-        "season_total_in": 127.0,
+        "base_depth_in": 131.0,
+        "season_total_in": 131.0,
         "surface": null,
         "report_updated_at": null
       },
       "weather": {
-        "temp_f": 24.0,
-        "wind_mph": 15.0,
+        "temp_f": 34.0,
+        "wind_mph": 20.0,
         "wind_gust_mph": null,
-        "short_forecast": "Chance Light Snow",
-        "forecast_period_name": "Overnight"
+        "short_forecast": "Heavy Snow",
+        "forecast_period_name": "This Afternoon"
       }
     },
     {
       "slug": "boreal",
       "name": "Boreal Mountain Resort",
-      "fetched_at_utc": "2026-12-29T12:17:46.662677Z",
+      "fetched_at_utc": "2026-12-29T20:22:35.066390Z",
       "stale": true,
       "sources": {
         "ops_url": "https://www.rideboreal.com/explore/status-conditions/recent-snowfall/",
@@ -309,17 +309,17 @@
         "report_updated_at": null
       },
       "weather": {
-        "temp_f": 25.0,
-        "wind_mph": 15.0,
+        "temp_f": 30.0,
+        "wind_mph": 18.0,
         "wind_gust_mph": null,
-        "short_forecast": "Light Snow Likely",
-        "forecast_period_name": "Overnight"
+        "short_forecast": "Heavy Snow",
+        "forecast_period_name": "This Afternoon"
       }
     },
     {
       "slug": "soda-springs",
       "name": "Soda Springs",
-      "fetched_at_utc": "2026-12-29T12:17:51.040700Z",
+      "fetched_at_utc": "2026-12-29T20:22:39.126805Z",
       "stale": true,
       "sources": {
         "ops_url": "https://www.skisodasprings.com/conditions/",
@@ -344,17 +344,17 @@
         "report_updated_at": null
       },
       "weather": {
-        "temp_f": 24.0,
-        "wind_mph": 17.0,
+        "temp_f": 30.0,
+        "wind_mph": 20.0,
         "wind_gust_mph": null,
-        "short_forecast": "Light Snow Likely",
-        "forecast_period_name": "Overnight"
+        "short_forecast": "Heavy Snow",
+        "forecast_period_name": "This Afternoon"
       }
     },
     {
       "slug": "tahoe-donner",
       "name": "Tahoe Donner",
-      "fetched_at_utc": "2026-12-29T12:17:55.208962Z",
+      "fetched_at_utc": "2026-12-29T20:22:42.837420Z",
       "stale": false,
       "sources": {
         "ops_url": "https://www.tahoedonner.com/downhill-ski/conditions/",
@@ -379,17 +379,17 @@
         "report_updated_at": null
       },
       "weather": {
-        "temp_f": 25.0,
-        "wind_mph": 10.0,
+        "temp_f": 32.0,
+        "wind_mph": 20.0,
         "wind_gust_mph": null,
-        "short_forecast": "Chance Light Snow",
-        "forecast_period_name": "Overnight"
+        "short_forecast": "Snow",
+        "forecast_period_name": "This Afternoon"
       }
     },
     {
       "slug": "homewood",
       "name": "Homewood Mountain Resort",
-      "fetched_at_utc": "2026-12-29T12:18:03.459940Z",
+      "fetched_at_utc": "2026-12-29T20:22:50.568235Z",
       "stale": false,
       "sources": {
         "ops_url": "https://skihomewood.com/snowreport/",
@@ -397,8 +397,8 @@
         "weather_forecast_url": "https://api.weather.gov/gridpoints/REV/29,89/forecast"
       },
       "ops": {
-        "open_flag": false,
-        "lifts_open": 0,
+        "open_flag": true,
+        "lifts_open": 4,
         "lifts_scheduled": null,
         "lifts_total": 7,
         "trails_open": 58,
@@ -414,11 +414,11 @@
         "report_updated_at": null
       },
       "weather": {
-        "temp_f": 29.0,
-        "wind_mph": 15.0,
+        "temp_f": 34.0,
+        "wind_mph": 20.0,
         "wind_gust_mph": null,
-        "short_forecast": "Chance Light Snow",
-        "forecast_period_name": "Overnight"
+        "short_forecast": "Snow",
+        "forecast_period_name": "This Afternoon"
       }
     }
   ]
