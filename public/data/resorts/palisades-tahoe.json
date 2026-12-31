@@ -1,7 +1,7 @@
 {
   "slug": "palisades-tahoe",
   "name": "Palisades Tahoe",
-  "fetched_at_utc": "2026-12-30T22:44:11.870479Z",
+  "fetched_at_utc": "2026-12-31T03:34:08.023615Z",
   "stale": false,
   "sources": {
     "ops_url": "https://www.palisadestahoe.com/mountain-information/mountain-report",
@@ -9,8 +9,8 @@
     "weather_forecast_url": "https://api.weather.gov/gridpoints/REV/28,94/forecast"
   },
   "ops": {
-    "open_flag": false,
-    "lifts_open": 0,
+    "open_flag": true,
+    "lifts_open": 3,
     "lifts_scheduled": null,
     "lifts_total": 39,
     "trails_open": 0,
@@ -26,10 +26,10 @@
     "report_updated_at": null
   },
   "weather": {
-    "temp_f": 35.0,
+    "temp_f": 23.0,
     "wind_mph": 20.0,
     "wind_gust_mph": null,
     "short_forecast": "Heavy Snow",
-    "forecast_period_name": "This Afternoon"
+    "forecast_period_name": "Tonight"
   }
 }
