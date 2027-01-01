@@ -1,8 +1,8 @@
 {
   "slug": "kirkwood",
   "name": "Kirkwood Mountain Resort",
-  "fetched_at_utc": "2026-12-31T20:07:54.917116Z",
-  "stale": false,
+  "fetched_at_utc": "2027-01-01T01:34:56.659678Z",
+  "stale": true,
   "sources": {
     "ops_url": "https://www.kirkwood.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
     "weather_points_url": "https://api.weather.gov/points/38.685,-120.0653",
@@ -27,9 +27,9 @@
   },
   "weather": {
     "temp_f": 31.0,
-    "wind_mph": 15.0,
+    "wind_mph": 7.0,
     "wind_gust_mph": null,
-    "short_forecast": "Snow Showers",
+    "short_forecast": "Light Snow Likely",
     "forecast_period_name": "This Afternoon"
   }
 }

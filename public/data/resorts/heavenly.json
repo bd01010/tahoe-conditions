@@ -1,8 +1,8 @@
 {
   "slug": "heavenly",
   "name": "Heavenly Mountain Resort",
-  "fetched_at_utc": "2026-12-31T20:07:48.839166Z",
-  "stale": false,
+  "fetched_at_utc": "2027-01-01T01:34:40.563407Z",
+  "stale": true,
   "sources": {
     "ops_url": "https://www.skiheavenly.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
     "weather_points_url": "https://api.weather.gov/points/38.9353,-119.94",
@@ -27,9 +27,9 @@
   },
   "weather": {
     "temp_f": 36.0,
-    "wind_mph": 10.0,
+    "wind_mph": 5.0,
     "wind_gust_mph": null,
-    "short_forecast": "Snow",
+    "short_forecast": "Light Snow Likely",
     "forecast_period_name": "This Afternoon"
   }
 }
