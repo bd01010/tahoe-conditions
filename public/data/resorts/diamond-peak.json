@@ -1,7 +1,7 @@
 {
   "slug": "diamond-peak",
   "name": "Diamond Peak",
-  "fetched_at_utc": "2027-01-01T18:03:51.206291Z",
+  "fetched_at_utc": "2027-01-02T00:00:18.115029Z",
   "stale": false,
   "sources": {
     "ops_url": "https://www.diamondpeak.com/mountain/conditions",
@@ -10,12 +10,12 @@
   },
   "ops": {
     "open_flag": true,
-    "lifts_open": 5,
+    "lifts_open": 6,
     "lifts_scheduled": null,
     "lifts_total": 7,
     "trails_open": 36,
     "trails_scheduled": null,
-    "trails_total": 36
+    "trails_total": 40
   },
   "snow": {
     "new_snow_24h_in": 0.0,
@@ -27,9 +27,9 @@
   },
   "weather": {
     "temp_f": 28.0,
-    "wind_mph": 10.0,
+    "wind_mph": 5.0,
     "wind_gust_mph": null,
-    "short_forecast": "Light Snow",
+    "short_forecast": "Chance Light Snow",
     "forecast_period_name": "New Year's Day"
   }
 }
